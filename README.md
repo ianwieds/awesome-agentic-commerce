@@ -171,6 +171,7 @@ Agentic commerce is AI agents finding products, paying for services and checking
 - [E-CommerceBench](https://github.com/QwenLM/E-CommerceBench) - Qwen benchmark where LLM agents run simulated online stores for a year.
 - [Magentic Marketplace](https://github.com/microsoft/multi-agent-marketplace) - Microsoft simulation of markets where buyer and seller agents transact.
 - [MerchantBench](https://github.com/KhanCold/merchantbench) - Year-long benchmark of LLM agents running seller-side store operations.
+- [What AI Agents Buy Online: Evidence from Retail Orders and Crypto Payments](https://doi.org/10.5281/zenodo.24624920) - Compares retail checkout routes with crypto settlements and payments linked to agent task logs.
 
 ## Guides
 
