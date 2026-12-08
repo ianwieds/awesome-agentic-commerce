@@ -149,6 +149,7 @@ Agentic commerce is AI agents finding products, paying for services and checking
 - [AgentPay SDK](https://github.com/worldliberty/agentpay-sdk) - SDK and CLI for agents to pay by card through Link or from a local crypto wallet.
 - [Bindu](https://github.com/GetBindu/Bindu) - Framework that adds identity, agent-to-agent messaging and x402 payments to agents.
 - [ClawRouter](https://github.com/BlockRunAI/ClawRouter) - LLM router where agents pay for each model call from one USDC wallet.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 for 3-D Secure virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 - [Link CLI](https://github.com/stripe/link-cli) - Stripe CLI that lets agents spend from a Link wallet after the user approves each purchase.
 - [Lucid Agents](https://github.com/daydreamsai/lucid-agents) - Commerce SDK for agents that pay, sell and trade services with other agents.
 - [MoonPay Skills](https://github.com/moonpay/skills) - Skills for agents to on-ramp, swap and move funds through the MoonPay CLI.
