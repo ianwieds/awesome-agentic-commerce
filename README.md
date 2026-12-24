@@ -161,6 +161,7 @@ Agentic commerce is AI agents finding products, paying for services and checking
 
 - [Agentic Market](https://agentic.market/) - Directory of services agents can pay for over x402 without API keys.
 - [Coinbase x402 Bazaar](https://docs.cdp.coinbase.com/x402/bazaar) - Discovery layer that lists x402 services for agents to find and pay.
+- [PactKept](https://pactkept.com/developers.html) - Checks a US business's state registration and its agent's signed spending authority before payment.
 - [UCP Checker](https://ucpchecker.com/) - Validator that checks a store's UCP profile and reports its status.
 - [x402scan](https://github.com/Merit-Systems/x402scan) - Explorer for x402 transactions, sellers and paid resources.
 
